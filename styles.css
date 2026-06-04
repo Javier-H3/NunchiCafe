@@ -1025,6 +1025,35 @@ img { display: block; max-width: 100%; }
   box-shadow: var(--shadow-md);
 }
 .contact-card-icon { font-size: 1.8rem; margin-bottom: .65rem; }
+
+/* ── Instagram Icon Styles ── */
+.instagram-icon-link {
+  display: inline-flex;
+  color: var(--caramel);
+}
+.instagram-svg {
+  width: 2.2rem;
+  height: 2.2rem;
+  transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+.contact-card:hover .instagram-svg {
+  transform: scale(1.2) rotate(8deg);
+  color: #E1306C;
+  filter: drop-shadow(0 4px 10px rgba(225, 48, 108, 0.3));
+}
+
+/* ── Google Maps Container ── */
+.map-container {
+  margin-top: 3.5rem;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(204,213,174,.4);
+  width: 100%;
+}
+.map-container iframe {
+  display: block;
+}
 .contact-card h3   { font-size: 1rem; font-weight: 700; margin-bottom: .4rem; }
 .contact-card p    { font-size: .85rem; color: var(--text-light); margin-top: .3rem; }
 .contact-link {
